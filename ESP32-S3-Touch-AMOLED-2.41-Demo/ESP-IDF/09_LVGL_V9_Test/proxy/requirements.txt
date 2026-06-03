@@ -1,0 +1,7 @@
+Pillow>=10.0.0
+
+# ASR (first run downloads models from ModelScope)
+# funasr
+# modelscope
+# torch
+# torchaudio

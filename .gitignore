@@ -1,0 +1,9 @@
+.DS_Store
+**/.DS_Store
+
+# ESP-IDF build artifacts
+**/build/
+**/sdkconfig.old
+
+# Local WiFi/proxy secrets — copy from wifi_config.h.example
+ESP32-S3-Touch-AMOLED-2.41-Demo/ESP-IDF/09_LVGL_V9_Test/main/wifi_config.h

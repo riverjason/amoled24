@@ -1,0 +1,52 @@
+================================================================================
+  联网 / ASR / LLM / TTS / 图片生成（2.41 AMOLED Chat 工程）
+================================================================================
+
+【联网 — ESP32（main/wifi_config.h）】
+  WIFI_SSID              Shifang-xiaozhi-AI
+  WIFI_PASSWORD          Tenclass@2025
+
+【中转 — 本机 proxy（main/wifi_config.h）】
+  CHAT_PROXY_HOST        172.19.5.27
+  CHAT_PROXY_PORT        8765
+
+  查 Mac IP: ipconfig getifaddr en0
+
+【ASR — 本机 FunASR，无需 Key】
+  ASR_PROVIDER           funasr
+  ASR_FUNASR_MODEL       paraformer-zh
+  ASR_FUNASR_PUNC        ct-punc-c
+  ASR_DEVICE             cpu
+  ASR_LANGUAGE           zh
+  ASR_BEAM_SIZE          5
+  HF_ENDPOINT            https://hf-mirror.com
+  模型源                 https://www.modelscope.cn
+
+【LLM — 智谱云端】
+  Key 申请               https://bigmodel.cn/usercenter/proj-mgmt/apikeys
+  ZAI_API_KEY            5f42861878d540dd8dc61ab638dc6c41.tKbpiJeGiMgqoPz7
+  API 基址               https://open.bigmodel.cn/api/paas/v4/
+  ZAI_CHAT_MODEL         glm-4-flash
+  CHAT_SYSTEM_PROMPT     口语简短回答，最多2句、不超过30字
+  CHAT_STREAM_TTS        1
+  CHAT_MAX_TOKENS        50
+  CHAT_TTS_MAX_CHARS     32
+  SKIP_LLM_REFINE        1
+
+【TTS — Edge，无需 Key】
+  TTS_PROVIDER           edge
+  TTS_EDGE_VOICE         zh-CN-XiaoxiaoNeural
+  ENABLE_PIPELINE_TTS    1
+
+【图片生成 — 智谱云端】
+  ENABLE_IMAGE_GEN       1
+  ENABLE_IMAGE           1
+  ZAI_IMAGE_MODEL        cogview-3-flash
+  IMAGE_MAX_SIZE         160
+
+【麦克风 INMP441 — main/board_config.h】
+  BCLK                   GPIO38
+  WS                     GPIO39
+  DIN                    GPIO40
+
+================================================================================
